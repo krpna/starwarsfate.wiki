@@ -1,9 +1,9 @@
 # Ajjax Fisto
-> Scoundrel Rebelde
-> Curiosa como um halfling
-> Sensitiva da Força
-> Construtora sagaz de Ryloth
-> Pilota Lendária
+Scoundrel Rebelde
+Curiosa como um halfling
+Sensitiva da Força
+Construtora sagaz de Ryloth
+Pilota Lendária
 
 
 
