@@ -1,4 +1,4 @@
-# Ajjax Fisto
+
 Scoundrel Rebelde
 Curiosa como um halfling
 Sensitiva da Força
