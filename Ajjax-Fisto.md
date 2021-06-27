@@ -1,9 +1,9 @@
 ### Aspectos
 Scoundrel Rebelde<br>
-Curiosa como um halfling
-Sensitiva da Força
-Construtora sagaz de Ryloth
-Pilota Lendária
+Curiosa como um halfling<br>
+Sensitiva da Força<br>
+Construtora sagaz de Ryloth<br>
+Pilota Lendária<br>
 
 
 # Perícias
