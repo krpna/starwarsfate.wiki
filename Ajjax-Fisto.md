@@ -1,18 +1,18 @@
-* ++
+# Aspectos
 Scoundrel Rebelde
-++
 Curiosa como um halfling
 Sensitiva da Força
 Construtora sagaz de Ryloth
 Pilota Lendária
 
 
-
+# Perícias
 Ótimo     (+4): Ofícios
 Bom	  (+3):	Provocar, Roubo
 Razoável  (+2): Enganação, Furtividade, Pilotar, Vontade
 Regular	  (+1): Atirar, Atletismo, Investigar, Recursos, Vigor
 
+#Façanhas
 - Upgrades de mecânico
 Está sempre fazendo upgrades na nave, por isso tem sempre uma carta na manga pra qualquer situação.
 
