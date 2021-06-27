@@ -6,13 +6,13 @@ Construtora sagaz de Ryloth<br>
 Pilota Lendária<br>
 
 
-# Perícias
+### Perícias
 Ótimo     (+4): Ofícios<br>
 Bom	  (+3):	Provocar, Roubo<br>
 Razoável  (+2): Enganação, Furtividade, Pilotar, Vontade<br>
 Regular	  (+1): Atirar, Atletismo, Investigar, Recursos, Vigor<br>
 
-#Façanhas
+### Façanhas
 - Upgrades de mecânico<br>
 Está sempre fazendo upgrades na nave, por isso tem sempre uma carta na manga pra qualquer situação.
 
